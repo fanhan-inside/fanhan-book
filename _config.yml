@@ -1,0 +1,6 @@
+title: Das Buch Der Kargsburg
+author: fANhAN iNSiDE
+logo: logo.svg
+
+execute:
+  execute_notebooks: force
