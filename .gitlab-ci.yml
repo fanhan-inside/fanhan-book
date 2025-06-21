@@ -1,7 +1,8 @@
 pages:
   stage: deploy
   script:
-  - echo 'Nothing to do...'
+  - pip install -u jupyter-book
+  - jupyter-book build
   artifacts:
     paths:
     - public

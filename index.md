@@ -6,9 +6,9 @@
 
 ## 其它相关站点
 
-+ **希帕索斯永垂不朽**：[https://fanhan-inside.bitbucket.io](https://fanhan-inside.bitbucket.io)
++ **希帕索斯永垂不朽**：<https://fanhan-inside.vercel.app>
   + 主要的个人博客站点，积累了迄今为止公开发表的各种文章，建立站点之前的内容也尽量搜集。
-+ **囧斋**：[https://fanhan-outside.vercel.app](https://fanhan-outside.vercel.app)
++ **囧斋**：<https://fanhan-outside.vercel.app>
   + 试验性个人博客站点，目的是增加功能精简样式，顺便整理原博客站点当中的内容索引及其它思路和脑洞。
 
 ## 本站建设宗旨
